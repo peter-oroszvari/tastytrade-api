@@ -1,7 +1,0 @@
-{
-  "name": "cegadat-backend",
-  "private": true,
-  "type": "commonjs",
-  "scripts": { "start": "node server.js", "import": "node import.js" },
-  "dependencies": { "express": "^4.21.2" }
-}
